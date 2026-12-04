@@ -9,7 +9,7 @@ The goal is to understand influencer performance and identify patterns across di
 
    Compare the number of followers across different channels and categories. Analyze and compare the total followers of each category. Evaluate the engagement rate and influence score of different channels.Analyze the application’s usage across different countries and identify the areas with the highest concentration of users. Highlight the total number of posts shared by the top-performing channels. Present all these insights through a creative and interactive dashboard.
 
-3. Tech Stack
+3. Tools
 
     The dashboard was built using the following tools and technologies:
    
