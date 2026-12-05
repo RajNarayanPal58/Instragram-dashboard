@@ -75,22 +75,6 @@ These slicers allow users to filter the dashboard and explore influencer perform
 
 This dashboard helps brands and marketing teams make informed decisions when selecting Instagram influencers for promotional campaigns.
 
-Better Influencer Selection: Helps identify influencers with strong follower bases.
-
-Audience Analysis: Provides insights into which content categories attract larger audiences.
-
-Market Identification: Helps understand the geographical distribution of influencers across countries.
-
-Engagement Evaluation: Allows comparison of engagement rates across different Country.
-
-Content Activity: Helps evaluate posting activity across different Country.
-
-Data-Driven Decisions: Reduces dependence on follower counts alone when evaluating influencer performance.
-
-📈 Overall Business Value
-
-The project transforms raw Instagram influencer data into an interactive analytical dashboard. It helps marketing teams evaluate influencer performance, explore potential markets, compare content categories, and make more informed influencer marketing decisions.
-
 •	Analyzed a dataset of 100 Instagram influencers across 24 countries to evaluate influencer performance and audience distribution.
 
 •	Developed an interactive Power BI dashboard to analyze followers, engagement rates, influence scores, posts, and country rank.
@@ -102,6 +86,12 @@ The project transforms raw Instagram influencer data into an interactive analyti
 •	Identified the United States and India as the top 2 markets, accounting for 62.34% of the total influencer influence score, supporting market prioritization and targeted influencer marketing strategies.
 
 •	Developed an interactive Power BI dashboard to monitor influencer reach, engagement rate, influence score, country distribution, and category performance for data-driven marketing decisions.
+
+
+📈 Overall Business Value
+
+The project transforms raw Instagram influencer data into an interactive analytical dashboard. It helps marketing teams evaluate influencer performance, explore potential markets, compare content categories, and make more informed influencer marketing decisions.
+
 
 
 6. Screenshots / Demos
