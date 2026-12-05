@@ -7,7 +7,7 @@ The goal is to understand influencer performance and identify patterns across di
 
 2. Project Objectives
 
-   Compare the number of followers across different channels and categories. Analyze and compare the total followers of each category. Evaluate the engagement rate and influence score of different channels.Analyze the application’s usage across different countries and identify the areas with the highest concentration of users. Highlight the total number of posts shared by the top-performing channels. Present all these insights through a creative and interactive dashboard.
+   Compare the number of followers across different channels and categories. Analyze and compare the total followers of each category. Evaluate the engagement rate and posts of different country.Analyze the application’s usage across different countries and identify the areas with the highest concentration of users. Present all these insights through a creative and interactive dashboard.
 
 3. Tools
 
@@ -27,7 +27,7 @@ The goal is to understand influencer performance and identify patterns across di
 
 5. Features / Highlights
 
-  Brands and marketing teams often face difficulties identifying the right Instagram influencers for their promotional campaigns. Having a large number of followers does not always mean an influencer has high engagement or strong influence.
+  To help businesses and marketing teams make informed influencer marketing decisions by analyzing Instagram influencer performance, identifying high-engagement influencers, comparing audience reach across categories and countries, and selecting suitable influencers for more effective promotional campaigns.
   
   • Goal of the Dashboard To deliver an interactive visual tool that: Identify influencers with strong audience engagement.
 
@@ -35,9 +35,9 @@ Compare influencer performance across different categories.
 
 Understand which countries have the highest concentration of influencers.
 
-Evaluate the relationship between followers, engagement rates, and influence scores.
+Evaluate the relationship between country, engagement rates, and posts.
 
-Identify popular channels based on followers and content activity.
+Identify popular channels based on followers.
 
  ## Walkthrough of Key Visuals
 
@@ -57,11 +57,11 @@ A filled map visualizing the geographical distribution of Instagram influencers 
 4. Category-wise Total Followers
 A bar chart comparing total followers across different influencer categories. It helps identify which content categories attract the largest audience.
 
-5. Total Posts by Channel
-A pie chart showing the distribution of posts across different Instagram channels. It helps compare content publishing activity.
+5. Sum of Influence Score by Country
+A pie chart showing the total influence score across different countries to compare influencer impact by location and identify countries with a stronger overall influencer presence.
 
-6. Engagement Rate and Influence Score by Channel
-A combination chart comparing engagement rates and influence scores across Instagram channels to understand differences in influencer performance.
+6. Engagement Rate and Total Posts by Country
+A combination chart comparing engagement rates and total posts across different countries to analyze content activity and audience engagement, helping identify countries with higher influencer engagement and posting activity.
 
 7. Interactive Slicers
 The dashboard includes three interactive slicers:
@@ -75,15 +75,15 @@ These slicers allow users to filter the dashboard and explore influencer perform
 
 This dashboard helps brands and marketing teams make informed decisions when selecting Instagram influencers for promotional campaigns.
 
-Better Influencer Selection: Helps identify influencers with strong follower bases and influence scores.
+Better Influencer Selection: Helps identify influencers with strong follower bases.
 
 Audience Analysis: Provides insights into which content categories attract larger audiences.
 
 Market Identification: Helps understand the geographical distribution of influencers across countries.
 
-Engagement Evaluation: Allows comparison of engagement rates across different influencer channels.
+Engagement Evaluation: Allows comparison of engagement rates across different Country.
 
-Content Activity: Helps evaluate posting activity across different channels.
+Content Activity: Helps evaluate posting activity across different Country.
 
 Data-Driven Decisions: Reduces dependence on follower counts alone when evaluating influencer performance.
 
