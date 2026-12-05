@@ -91,6 +91,19 @@ Data-Driven Decisions: Reduces dependence on follower counts alone when evaluati
 
 The project transforms raw Instagram influencer data into an interactive analytical dashboard. It helps marketing teams evaluate influencer performance, explore potential markets, compare content categories, and make more informed influencer marketing decisions.
 
+•	Analyzed a dataset of 100 Instagram influencers across 24 countries to evaluate influencer performance and audience distribution.
+
+•	Developed an interactive Power BI dashboard to analyze followers, engagement rates, influence scores, posts, and country rank.
+
+•	Analyzed country-wise influencer performance and identified the United States, India, and the United Kingdom as the top 3 countries by combined influence score, accounting for 70.24% of total influencer score points, supporting geographic influencer marketing analysis.
+
+•	Identified Music and Content Creator as the top 2 categories by combined influencer score, contributing 55.18% of total influencer score points, helping businesses identify high-influence content categories for marketing campaign planning.
+
+•	Identified the United States and India as the top 2 markets, accounting for 62.34% of the total influencer influence score, supporting market prioritization and targeted influencer marketing strategies.
+
+•	Developed an interactive Power BI dashboard to monitor influencer reach, engagement rate, influence score, country distribution, and category performance for data-driven marketing decisions.
+
+
 6. Screenshots / Demos
 
 Dashboard preview :[ https://github.com/RajNarayanPal58/Instragram-dashboard/blob/main/Instragram%20Influencer%20report.png](https://github.com/RajNarayanPal58/Instragram-dashboard/blob/main/Instragram%20Influencer.png)
