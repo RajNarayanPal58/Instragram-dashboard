@@ -39,7 +39,7 @@ Evaluate the relationship between country, engagement rates, and posts.
 
 Identify popular channels based on followers.
 
- ## Walkthrough of Key Visuals
+6.Walkthrough of Key Visuals
 
 1. KPI Cards
 - **Average Engagement Rate:** Displays the average engagement rate of Instagram influencers.
@@ -71,7 +71,7 @@ The dashboard includes three interactive slicers:
 
 These slicers allow users to filter the dashboard and explore influencer performance based on selected criteria.
 
-💼 Business Impact
+7.💼 Business Impact
 
 This dashboard helps brands and marketing teams make informed decisions when selecting Instagram influencers for promotional campaigns.
 
@@ -89,13 +89,13 @@ Data-Driven Decisions: Reduces dependence on follower counts alone when evaluati
 
 
 
-📈 Overall Business Value
+8.📈 Overall Business Value
 
 The project transforms raw Instagram influencer data into an interactive analytical dashboard. It helps marketing teams evaluate influencer performance, explore potential markets, compare content categories, and make more informed influencer marketing decisions.
 
 
 
-6. Screenshots / Demos
+9. Screenshots / Demos
 
 Dashboard preview :[ https://github.com/RajNarayanPal58/Instragram-dashboard/blob/main/Instragram%20Influencer%20report.png](https://github.com/RajNarayanPal58/Instragram-dashboard/blob/main/Instragram%20Influencer.png)
 
