@@ -39,7 +39,7 @@ Evaluate the relationship between country, engagement rates, and posts.
 
 Identify popular channels based on followers.
 
-6.Walkthrough of Key Visuals
+### 6. Walkthrough of Key Visuals
 
 1. KPI Cards
 - **Average Engagement Rate:** Displays the average engagement rate of Instagram influencers.
