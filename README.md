@@ -97,7 +97,7 @@ The project transforms raw Instagram influencer data into an interactive analyti
 
 9. Screenshots / Demos
 
-Dashboard preview :[ https://github.com/RajNarayanPal58/Instragram-dashboard/blob/main/Instragram%20Influencer%20report.png](https://github.com/RajNarayanPal58/Instragram-dashboard/blob/main/Instragram%20Influencer.png)
+Dashboard preview :https://github.com/RajNarayanPal58/Instragram-dashboard/blob/main/Instragram%20Influencer.png
 
 
 
